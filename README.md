@@ -1,4 +1,4 @@
-# AutoGNN-RL 🚀
+# AutoGNN-NAS-RL 
 
 **Neural Architecture Search (NAS) for Graph Neural Networks using Reinforcement Learning**
 
