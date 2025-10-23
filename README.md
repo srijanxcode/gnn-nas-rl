@@ -4,7 +4,7 @@
 
 ---
 
-## 🔥 Project Overview
+## Project Overview
 
 This project implements a **Reinforcement Learning (RL) based Neural Architecture Search (NAS)** pipeline for designing **Graph Neural Networks (GNNs)** automatically.  
 
@@ -14,7 +14,7 @@ Think of it as an **AI designing AI** — your RL agent acts as a neural archite
 
 ---
 
-## 🧠 Motivation
+## Motivation
 
 - Manual GNN design is **time-consuming** and requires expertise.
 - RL can **automatically explore** architecture space and optimize performance.
